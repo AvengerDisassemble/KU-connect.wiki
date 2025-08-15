@@ -12,7 +12,7 @@ Stakeholder | Interests
 -- | --
 Students | Need easy access to relevant technical opportunities and a trusted platform to showcase skills, transcripts, and portfolios to employers.
 Employers | Want access to qualified SKE/CPE graduates and verification that candidates are legitimate KU students.
-Administration | Need to strengthen industry partnerships, demonstrate program effectiveness, maintain platform security, and verify users while preventing abuse.
+Administration | Need tools to verify users, approve content, and maintain platform security while preventing spam and abuse.
 Faculty & Professors | Want visibility into industry trends and employer skill requirements to align curriculum and track program effectiveness.
 
 ## Vision
