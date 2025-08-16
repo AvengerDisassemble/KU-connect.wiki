@@ -66,7 +66,6 @@ Before deciding on KU Connect, we considered these alternatives:
 
 ## Optional Features For Staged Release
 ### Future Enhancements (Post-Launch):
-- Mobile native applications (iOS/Android)
 - Advanced analytics and reporting beyond basic metrics
 - Integration with external job boards
 - Expansion to other KU departments
