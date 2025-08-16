@@ -2,7 +2,7 @@
 Welcome to KU-Connect wiki page!
 ## Document Lists:
 - [[Project Vision and Scope]]
-- [[Project Plan]]
+- [[Project Development Plan]]
 - [[User Stories]]
 - [[Requirements]]
 - [[Use Cases]]
