@@ -6,29 +6,6 @@ Revised: 16 Aug 2025
 ## Statement of Work
 This project will produce a specialized job platform connection **KU's SKE and CPE** students with verified employers that satisfy the requirements as specified in [[Requirements]]. The application will be written in Node.js, JavaScript, using Express.js and Next.js frameworks, and runnable on Windows, Linux, or MacOS, assuming the required software is installed.
 
-## Development Process
-We'll follow an **Unified Process** with 2-week sprints, allowing for iterative development.
-
-## Workflow
-- At the start of each iteration, the Vision, Project Plan, and Requirements are reviewed and updated.
-- A goal and at least one milestone are defined for the iteration and documented in the Iteration Plan.
-- Major work for the iteration is defined and recorded in the Iteration Plan.
-- The application design is reviewed and revised (if needed) to accommodate new features.
-- The Iteration Plan, including the goal, milestone(s), and major work, is added to the wiki.
-- Tasks are added to the Project Backlog on GitHub.
-- A GitHub Task Board is created to track progress for the iteration.
-- **GitHub Flow** is used to manage code.
-- Defects and other issues are tracked using the GitHub Issue Tracker.
-- Weekly meeting every Wednesday and Sunday at 8:00 PM (GMT+07).
-
-## Technology and Tools
-- The backend will be built with Node.js and the Express.js framework, while the frontend will use Next.js.
-- GitHub is used for source code management, issue tracking, and automated testing.
-- The GitHub Wiki is used for project documentation.
-- GitHub Projects is used for backlog management, task planning, and iteration tracking.
-- The Visual Studio Code (VS Code) IDE is used for development and testing.
-- Discord is used for communication and coordination among team members.
-
 ## Timeline
 | Period | Major Work and Features |
 |:--------:| ---- |
