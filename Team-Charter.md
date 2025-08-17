@@ -1,4 +1,3 @@
-Note: This team charter is still under construction and not yet enforced.
 ## Development process
 - The development shall follow the Unified Process, which shall consist of multiple iterations within each phase.
 - There shall be two product owners overseeing the development backlog. These two product owners shall decide on feature addition or removal.
