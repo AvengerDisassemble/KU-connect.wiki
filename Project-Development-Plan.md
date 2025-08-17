@@ -4,7 +4,7 @@ Author: Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nich
 Revised: 16 Aug 2025
 
 ## Statement of Work
-This project will produce a specialized job platform connection **KU's SKE an d CPE** students with verified employers that satisfy the requirements as specified in [[Requirements]]. The application will be written in Node.js, JavaScript, using Express.js and Next.js frameworks, and runnable on Windows, Linux, or MacOS, assuming the required software is installed.
+This project will produce a specialized job platform connection **KU's SKE and CPE** students with verified employers that satisfy the requirements as specified in [[Requirements]]. The application will be written in Node.js, JavaScript, using Express.js and Next.js frameworks, and runnable on Windows, Linux, or MacOS, assuming the required software is installed.
 
 ## Development Process
 We'll follow an **Unified Process** with 2-week sprints, allowing for iterative development.
