@@ -15,3 +15,12 @@ Note: This team charter is still under construction and not yet enforced.
 - The Wednesday meeting will be about the progress and helping each team member to overcome any problems or blockers, similar to a daily scrum. The meeting will also be timeboxed for 30 minutes.
 - The Sunday meeting at the end of each sprint will consist of sprint planning and retrospective. The Sunday meeting in the middle of the sprint will be about the progress and process.
 - The date and time of these meetings are flexible and must be adjusted to fit the team member's time.
+- The main branch in GitHub shall only host working code. Under no circumstances shall it be directly committed to. 
+- Any suggestions are welcome with open arms. They can be posted in the Discord server.
+
+## Tools and Platforms
+1. **Line**: For scheduling meetings and communication. This is the preferred channel.
+2. **Discord**: Discussion and process suggestions
+3. **GitHub**: Source code management, technical suggestions, and issue tracking
+4. **GitHub Project**: Task tracking and project planning
+5. **GitHub wiki**: Documentation
