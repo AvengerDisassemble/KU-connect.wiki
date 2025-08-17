@@ -7,7 +7,7 @@ Note: This team charter is still under construction and not yet enforced.
 - The majority of the team members must agree upon any major decision to become effective. However, if there is a prolonged disagreement, the project manager shall make the final decision.
 - The development process shall be followed strictly, but the workflow shall be subject to the additional team agreement.
 - The development process and workflow can be changed later in the development. The development process must only be changed during the sprint planning or retrospective meeting. However, the workflow can be changed in any meeting.
-- An emergency meeting can be called by anyone with 1 day's prior notice.
+- An emergency meeting can be called by anyone with 6 hours' prior notice.
 
 ## Workflow
 - Communication between team members is highly encouraged.
