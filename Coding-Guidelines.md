@@ -13,38 +13,48 @@ src/
 ├─ hooks/          # Custom React hooks for shared logic
 ├─ styles/         # Global styles and Tailwind configuration
 ├─ utils/          # Helper functions and utility classes
-├─ services/       # API calls and external service integrations (e.g., api.js)
-├─ App.jsx         # Main application component
-└─ main.jsx        # Entry point of the application
+├─ services/       # API calls and external service integrations (e.g., api.ts)
+├─ App.tsx         # Main application component
+└─ main.tsx        # Entry point of the application
 
 ```
 
 ## 2. Naming Conventions
-- **Components:** Use PascalCase and the .jsx file extension (e.g., Header.jsx, NoteCard.jsx).
-- **Files & Helpers:** Use camelCase for all other files (e.g., formatDate.js, api.js).
-- **Constants:** Use UPPER_CASE with underscores (e.g., API_BASE_URL).
-- **Variables, Functions:** Use descriptive camelCase (e.g., userName, formatDate).
-- **Booleans:** Prefix with is, has, or can (e.g., isUserLoggedIn).
+- **Components:** Use PascalCase and the `.tsx` file extension (e.g., `Header.tsx`, `NoteCard.tsx`).
+- **Files & Helpers:** Use camelCase for all other files (e.g., `formatDate.ts`, `api.ts`).
+- **Types/Interfaces:** Use PascalCase (e.g., `User`, `ApiResponse`).
+- **Constants:** Use UPPER_CASE with underscores (e.g., `API_BASE_URL`).
+- **Variables, Functions:** Use descriptive camelCase (e.g., `userName`, `formatDate`).
+- **Booleans:** Prefix with is, has, or can (e.g., `isUserLoggedIn`).
 
 ## 3. Component Structure
 - Use **functional components** (not class).
 - Keep components small and focused.
 - Order: imports → hooks/state → handlers → JSX return.
+- Use **TypeScript interfaces/types** for props.
+- Mark optional props with `?` and set default values using default parameters.
 
-```jsx
-import React, { useState } from "react";
+```tsx
+import React from "react";
 
-function NoteCard({ title, content, onDelete }) {
-const handleClick = () => onDelete();
-
-return (
-  <div className="note">
-    <h1>{title}</h1>
-    <p>{content}</p>
-    <button onClick={handleClick}>Delete</button>
-  </div>
-);
+interface NoteCardProps {
+  title: string;
+  content: string;
+  onDelete: () => void;
+  age?: number; // optional
 }
+
+const NoteCard: React.FC<NoteCardProps> = ({ title, content, onDelete, age = 18 }) => {
+  const handleClick = () => onDelete();
+
+  return (
+    <div className="note">
+      <h1>{title}</h1>
+      <p>{content} - {age}</p>
+      <button onClick={handleClick}>Delete</button>
+    </div>
+  );
+};
 
 export default NoteCard;
 ```
@@ -60,36 +70,55 @@ export default NoteCard;
 </button>
 ```
 
-## 5.Prop Types and Default Props
+## 5. State & Hooks
+- Use React hooks such as `useState`, `useEffect`, and others.
+- Always define types explicitly when they cannot be inferred.
+- Use union types or generic parameters for complex states.
+- Extract repeated logic into **custom hooks** with proper typing.
 
-Use PropTypes for type-checking is optional but highly recommended.
+```tsx
+const [count, setCount] = useState<number>(0);
+const [user, setUser] = useState<User | null>(null);
 
+useEffect(() => {
+  console.log("User changed:", user);
+}, [user]);
+
+// Example of a custom hook
+function useToggle(initialValue: boolean = false): [boolean, () => void] {
+  const [value, setValue] = useState<boolean>(initialValue);
+  const toggle = () => setValue((prev) => !prev);
+  return [value, toggle];
+}
 ```
-import PropTypes from 'prop-types';
 
-const MyComponent = ({ name, age }) => { /* ... */ };
+## 6. Imports
+- Group imports in the following order:
+  1. React.
+  2. External libraries.
+  3. Local Files: Components, hooks, or utils from within the project.  
+- Use absolute imports (configured in tsconfig.json) instead of long relative paths.
+- Avoid unused imports; enforce cleanup with ESLint.
 
-MyComponent.propTypes = {
-  // `name` is required
-  name: PropTypes.string.isRequired,
-  // `age` is optional
-  age: PropTypes.number,
+## 7. Event Handlers
+- **Naming:** Use descriptive names prefixed with a verb (e.g., `handleClick`, `handleSubmit`).
+- **Placement:** Define `handler` functions above the return statement.
+- **Typing:** Always specify event types for clarity and safety.
+
+```tsx
+// Input change event
+const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+  setValue(e.target.value);
+};
+
+// Form submit event
+const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  e.preventDefault();
+  // submit logic
+};
+
+// Button click event
+const handleClick = (e: React.MouseEvent<HTMLButtonElement>) => {
+  console.log("Button clicked");
 };
 ```
-
-## 6. State & Hooks
-- Use useState, useEffect, and other React hooks.
-- Consider custom hooks for repeated logic.
-
-## 7. Imports
-Group imports in the following order:
-1. React.
-2. External libraries.
-3. Local Files: Components, hooks, or utils from within the project.  
-
-Consider configuring absolute imports (e.g., with a jsconfig.json file) to avoid long relative paths.
-
-
-## 8. Event Handlers
-- **Naming:** Use descriptive names prefixed with a verb (e.g., handleClick, handleSubmit, handleInputChange).
-- **Placement:** Define handler functions above the JSX return statement. This separates logic from presentation.
