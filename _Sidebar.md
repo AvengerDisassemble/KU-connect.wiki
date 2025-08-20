@@ -1,4 +1,4 @@
-# Home Page
+# [[Home Page]]
 
 ## Documents
 - [[Project Vision and Scope]]
