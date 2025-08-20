@@ -1,6 +1,6 @@
 # [[Home]]
 
-## [Documents](https://github.com/AvengerDisassemble/KU-connect/wiki)
+## Documents
 - [[Project Vision and Scope]]
 - [[Project Development Plan]]
 - [[User Stories]]
