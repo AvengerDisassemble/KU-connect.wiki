@@ -9,17 +9,17 @@ This project will produce a specialized job platform connection **KU's SKE and C
 ## Timeline
 | Period | Major Work and Features |
 |:--------:| ---- |
-|  Aug 13-26 | Project foundation and planning | 
+|  Aug 7-24 | Project foundation and planning | 
 |          | Stakeholder meetings, system architecture design, development environment setup, risk assessment |
-| Aug 27-Sep 16 | Core system foundation | 
+| Aug 25-Sep 7 | Core system foundation | 
 |          | Database design |
 |          | KU authentication integration |
 |          | UI/UX prototyping, security framework setup |
-| Sep 17-Oct 21 | Feature development and integration | 
+| Sep 8-Oct 19 | Feature development and integration | 
 |          | Student features (weeks 6-7) |
 |          | Employer features (weeks 8-9) |
 |          | Administrative features and Professor dashboard (week 10) |
-| Oct 22-30 | Testing, deployment, and launch | 
+| Oct 20-28 | Testing, deployment, and launch | 
 |          | System integration testing, user acceptance testing, production deployment, documentation completion |
 
 ## Milestones
