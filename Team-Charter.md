@@ -18,6 +18,8 @@
 - Any suggestions are welcome with open arms. They can be posted in the Discord server.
 - The meeting will be facilitated by the project manager (team lead).
 - Every meeting must have an agenda and minutes listed out at least a day before to ensure effectiveness.
+- On the criteria acceptance, everyone will initially assess their criteria and move their task from 'in progress' to 'review'. The more in-depth criteria review will be performed by another person.
+- One person should not review more than 2 tasks at a time.
 
 
 ## Tools and Platforms
