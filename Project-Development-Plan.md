@@ -31,26 +31,22 @@ Week | Milestones
 5 | Core system foundation development finished with basic platform structure. |
 | | Database design and security framework setup operational. |
 | | UI/UX design and prototyping completed for all major user interfaces. |
-6 | Student authentication system functional. |
-| | Basic student profile creation and editing interface implemented. |
-| | Job posting display system operational for students to view available positions. |
-7 | Student job browsing and filtering system completed with search capabilities. |
-| | Student application submission functionality implemented. |
-| | Saved opportunities feature operational for job bookmarking. |
-8 | Employer registration and verification system functional. |
-| | Employer job posting creation interface completed with detailed specifications. |
+6 | Basic student profile creation and editing interface implemented. |
+| | Employer registration and verification system functional. |
 | | Company profile management system implemented for employers. |
-9 | Employer notification system operational for receiving application alerts. |
-| | Employer candidate review system completed for viewing student profiles and applications. |
+7 | Employer job posting creation interface completed with detailed specifications. |
 | | Job posting management dashboard functional for employers. |
+| | Job posting display system operational for students to view available positions. |
+8 | Student application submission functionality implemented. |
+| | Student job browsing and filtering system completed with search capabilities. |
+| | Saved opportunities feature operational for job bookmarking. |
+9 | Student authentication system functional. |
+| | Employer notification system operational for receiving application alerts. |
+| | Employer candidate review system completed for viewing student profiles and applications. |
 10 | Administrative user approval system completed for students and employers. |
 | | Administrative job posting approval and moderation system operational. |
 | | Professor dashboard implemented with student registration insights and job market data. |
 | | Platform monitoring tools completed with activity tracking and spam prevention. |
-10 | Core feature development and integration completed for all user types. |
-| | Frontend and backend implementation finished with full system functionality. |
-| | Authentication system integration fully operational. |
-| | Testing and quality assurance conducted with comprehensive test coverage. |
 12 | System testing and deployment completed with platform live in production. |
 | | User acceptance testing successfully conducted with KU stakeholders. |
 | | Training and documentation delivered including user guides and technical docs. |
