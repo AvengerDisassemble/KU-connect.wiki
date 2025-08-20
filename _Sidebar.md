@@ -10,6 +10,7 @@
 - [[Software Design Diagram]]
 - [[Mockup UI]]
 - [[Coding Guidelines]]
+- [[Branch Naming Convention]]
 - [[Pull Request Guidelines]]
 - [[Technical Notes]]
 - [[Presentation Slide]]
