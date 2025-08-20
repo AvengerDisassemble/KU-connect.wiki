@@ -1,5 +1,3 @@
-# Branch Naming Convention
-
 To keep our Git workflow clean and consistent, we use the following branch naming format:  
 
 ```
