@@ -13,6 +13,7 @@ Welcome to KU-Connect wiki page!
 - [[Pull Request Guidelines]]
 - [[Technical Notes]]
 - [[Presentation Slide]]
+- [[Team Charter]]
 
 ## Iteration Plans
 - [[Iteration 1 Plan]]
