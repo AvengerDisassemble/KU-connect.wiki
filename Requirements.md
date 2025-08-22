@@ -2,23 +2,24 @@
 
 ## Functional Requirements
 
-### 1. User Access and Verification
-1.1. Only people with a KU account can access the system.  
-1.2. Four distinct user groups: Students (job seekers), Employers (job hirers), Administrators, and Professors.  
-1.3. Students and Employers must verify their identities through multi-layer verification to access the platform.  
-1.4. Administrators approve user registrations before account activation.
+### 1. User Access and Verification  
+1.1. Only people with a KU account can access the system as **job seekers** (students).  
+1.2. The system supports four distinct user groups: **Students (job seekers), Employers (job hirers), Administrators, and Professors.**  
+1.3. **Access for job seekers (students) is exclusively limited to those with valid KU accounts**; they must verify their identity through multi-layer verification to access the platform.  
+1.4. Employers (job hirers) must verify their KU affiliation through a separate verification process before accessing employer features.  
+1.5. Administrators approve all user registrations (both students and employers) before account activation.
 
 ### 2. Job Application Eligibility  
 2.1. Faculty members cannot apply for jobs.  
-2.2. Only students from SKE and CPE (both current and graduated) can apply for jobs.  
-2.3. Only verified, KU-affiliated employers can post job opportunities.
+2.2. Only students from SKE and CPE faculties (both current and graduated) with verified KU accounts can apply for jobs.  
+2.3. Only verified, KU-affiliated employers can post job opportunities.  
 
 ### 3. Student Features
 3.1. Students can create comprehensive profiles with personal information, and academic record.  
 3.2. Students can upload transcripts and portfolio documents to their profiles.  
 3.3. Students can search and filter job opportunities by field, salary, and work type.  
 3.4. Students can save job postings to their personal bookmark list for later review.  
-3.5. Students can apply for jobs with one click using their pre-uploaded transcript and profile information.
+3.5. Students can apply for jobs with one click using their pre-uploaded transcript and profile information. 
 3.6. Students receive confirmation when applications are submitted and basic status updates.
 
 ### 4. Employer Features  
