@@ -1,4 +1,26 @@
 # Backend (NodeJS)
+## File Structure
+```
+/project-root
+│
+├── /src                       # Application source code
+│   ├── /config                # Configuration files (e.g., DB, environment)
+│   ├── /controllers           # Controllers to handle API requests & responses
+│   ├── /routes                # Route definitions and endpoint organization
+│   ├── /models                # Database models / schemas
+│   ├── /services              # Business logic and service layer
+│   ├── /middlewares           # Express middlewares (auth, validation, error handling)
+│   ├── /utils                 # Utility functions and helpers
+│   ├── /validators            # Input validation schemas
+│   ├── /jobs                  # Feature folders (optional, feature-based grouping)
+│   └── app.js                 # App initialization (Express app setup)
+│
+├── /tests                     # Automated tests (unit, integration)
+├── .env                       # Environment variables
+├── server.js                  # Server startup and HTTP server (entry point)
+├── package.json
+└── README.md
+```
 ## Naming convention
 1. Use camelCase for variables and functions (getUserData).
 2. Use PascalCase for classes and constructors (UserModel)
