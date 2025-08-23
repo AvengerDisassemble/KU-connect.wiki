@@ -17,9 +17,9 @@ Welcome to KU-Connect wiki page!
 - [[Team Charter]]
 
 ## Iteration Plans
-- [[Iteration 1]] Plan
-- [[Iteration 2]] Plan
-- [[Iteration 3]] Plan
+- [[Iteration 1]]
+- [[Iteration 2]]
+- [[Iteration 3]]
 - To be added
 
 ## Retrospective Meetings
