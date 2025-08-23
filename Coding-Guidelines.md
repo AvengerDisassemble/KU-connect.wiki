@@ -3,6 +3,7 @@
 1. Use camelCase for variables and functions (getUserData).
 2. Use PascalCase for classes and constructors (UserModel)
 3. Use UPPERCASE for constants (API_URL).
+4. Use kebab-case for file and folder names (user-controler.js).
 ## Coding Style
 The coding style shall follow the [JavaScript Standard Style](https://standardjs.com/rules).
 ## Documenting 
