@@ -1,5 +1,94 @@
 # Backend (NodeJS)
-1. The coding style shall follow the [JavaScript Standard Style](https://standardjs.com/rules).
+## Naming convention
+1. Use camelCase for variables and functions (getUserData).
+2. Use PascalCase for classes and constructors (UserModel)
+3. Use UPPERCASE for constants (API_URL).
+## Coding Style
+The coding style shall follow the [JavaScript Standard Style](https://standardjs.com/rules).
+## Documenting 
+The documenting standard will follow the [JSDoc Standard](https://jsdoc.app/).
+### Function
+```js
+/**
+ * Represents a book.
+ * @param {string} title - The title of the book.
+ * @param {string} author - The author of the book.
+ */
+function Book(title, author) {
+}
+```
+Note: There is a "@constructor" included in the example. However, since we are writing a simple class, it won't be necessary.
+### Class
+```js
+/** Class representing a point. */
+class Point {
+    /**
+     * Create a point.
+     * @param {number} x - The x value.
+     * @param {number} y - The y value.
+     */
+    constructor(x, y) {
+        // ...
+    }
+
+    /**
+     * Get the x value.
+     * @return {number} The x value.
+     */
+    getX() {
+        // ...
+    }
+
+    /**
+     * Get the y value.
+     * @return {number} The y value.
+     */
+    getY() {
+        // ...
+    }
+
+    /**
+     * Convert a string containing two comma-separated numbers into a point.
+     * @param {string} str - The string containing two comma-separated numbers.
+     * @return {Point} A Point object.
+     */
+    static fromString(str) {
+        // ...
+    }
+}
+```
+### Module
+```js
+/** @module color/mixer */
+
+/** The name of the module. */
+export const name = 'mixer';
+
+/** The most recent blended color. */
+export var lastColor = null;
+
+/**
+ * Blend two colors together.
+ * @param {string} color1 - The first color, in hexadecimal format.
+ * @param {string} color2 - The second color, in hexadecimal format.
+ * @return {string} The blended color.
+ */
+export function blend(color1, color2) {}
+
+// convert color to array of RGB values (0-255)
+function rgbify(color) {}
+
+export {
+    /**
+     * Get the red, green, and blue values of a color.
+     * @function
+     * @param {string} color - A color, in hexadecimal format.
+     * @returns {Array.&lt;number>} An array of the red, green, and blue values,
+     * each ranging from 0 to 255.
+     */
+    rgbify as toRgb
+}
+```
 
 # Frontend (React)
 
