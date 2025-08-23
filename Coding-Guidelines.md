@@ -12,7 +12,6 @@
 │   ├── /middlewares           # Express middlewares (auth, validation, error handling)
 │   ├── /utils                 # Utility functions and helpers
 │   ├── /validators            # Input validation schemas
-│   ├── /jobs                  # Feature folders (optional, feature-based grouping)
 │   └── app.js                 # App initialization (Express app setup)
 │
 ├── /tests                     # Automated tests (unit, integration)
