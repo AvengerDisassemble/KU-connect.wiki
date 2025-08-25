@@ -1,7 +1,7 @@
 To keep our Git workflow clean and consistent, we use the following branch naming format:  
 
 ```
-dev/<Type>/<Team>/<Description>
+<Type>/<Team>/<Description>
 ```
 
 
@@ -50,9 +50,9 @@ A short, kebab-case description of the branch purpose.
 ---
 
 ## 3. Examples  
-- `dev/feature/backend/add-user-login`  
-- `dev/bugfix/frontend/fix-dashboard-layout`  
-- `dev/chore/devops/update-dockerfile`  
-- `dev/docs/frontend/add-readme-guide`  
-- `dev/refactor/backend/cleanup-auth-service`  
+- `feature/backend/add-user-login`  
+- `bugfix/frontend/fix-dashboard-layout`  
+- `chore/devops/update-dockerfile`  
+- `docs/frontend/add-readme-guide`  
+- `refactor/backend/cleanup-auth-service`  
 
