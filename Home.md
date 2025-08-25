@@ -15,7 +15,7 @@ Welcome to KU-Connect wiki page!
 - [[Technical Notes]]
 - [[Presentation Slide]]
 - [[Team Charter]]
--[[Database Diagram]]
+- [[Database Diagram]]
 
 ## Iteration Plans
 - [[Iteration 1 Plan]]
