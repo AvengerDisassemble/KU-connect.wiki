@@ -24,6 +24,6 @@
 - To be added
 
 ## Retrospective Meetings
-- [[Week-1 Meeting]]
-- [[Week-2 Meeting]]
+- [[Iteration 1 Meeting]]
+- [[Iteration 2 Meeting]]
 - To be added
