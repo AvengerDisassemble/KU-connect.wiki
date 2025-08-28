@@ -1,4 +1,4 @@
-# KU-Connect Project Plan
+# KU Connect Project Plan
 Author: Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul
 
 Revised: 16 Aug 2025
