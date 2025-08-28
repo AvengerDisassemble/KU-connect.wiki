@@ -1,4 +1,4 @@
-# KU-Connect Vision and Scope
+# KU Connect Vision and Scope
 Author: Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul
 Revised: 15 Aug 2025
 
