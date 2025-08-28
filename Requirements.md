@@ -1,4 +1,4 @@
-# KU-Connect Functional and Non-Functional Requirements
+# KU Connect Functional and Non-Functional Requirements
 
 ## Functional Requirements
 
