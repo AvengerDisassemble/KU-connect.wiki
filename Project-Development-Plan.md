@@ -13,7 +13,6 @@ This project will produce a specialized job platform connection **KU's SKE and C
 |          | Stakeholder meetings, system architecture design, development environment setup, risk assessment |
 | Aug 25-Sep 7 | Core system foundation | 
 |          | Database design |
-|          | KU authentication integration |
 |          | UI/UX prototyping, security framework setup |
 | Sep 8-Oct 19 | Feature development and integration | 
 |          | Student features (weeks 6-7) |
