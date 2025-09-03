@@ -20,5 +20,4 @@
 ### Acceptance Criteria
 - Core system foundation is implemented and stable on basic platform structure.
 - Database design is complete, documented, and security framework is operational.
-- KU authentication integration is functional and tested.
 - UI/UX prototypes are reviewed, approved, and ready for implementation.
