@@ -14,7 +14,7 @@
 - ```POST /job/[job ID]/report```: Reporting the job.
 - ```POST /job/[job ID]/applyer```: Accepting or rejecting an applyer.
 - ```PATCH /job/[job ID]```: Update the job recruitment.
-### Account verification and registration
+## Account verification and registration
 - ```POST /login```: Verifying for a user logging in.
 - ```POST /signup/user```: Registering a new account for an alumni user.
 - ```POST /signup/enterprise```: Registering a new account for a company.
