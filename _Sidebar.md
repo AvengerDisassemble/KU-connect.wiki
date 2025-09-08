@@ -16,6 +16,7 @@
 - [[Presentation Slide]]
 - [[Team Charter]]
 - [[Database Diagram]]
+- [[API endpoints]]
 
 ## Iteration Plans
 - [[Iteration 1 Plan]]
