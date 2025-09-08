@@ -111,9 +111,6 @@ export {
     rgbify as toRgb
 }
 ```
-## File Structure
-(Not yet finalized)
-
 ## Test
 (Not yet finalized)
 
