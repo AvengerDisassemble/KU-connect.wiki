@@ -16,6 +16,7 @@ Welcome to KU-Connect wiki page!
 - [[Presentation Slide]]
 - [[Team Charter]]
 - [[Database Diagram]]
+- [[API-endpoints]]
 - [SRS Document](https://docs.google.com/document/d/1TMEH6DkOMZ4MJNxskWZKRddUrtCr4KHu4APG103CEtY/edit?usp=sharing)
 
 ## Iteration Plans
