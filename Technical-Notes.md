@@ -23,3 +23,53 @@ It is intended to help team members avoid repeating the same problems and quickl
 
 ### 3. Notes / Tips  
 Additional notes, workarounds, or reminders that may help in similar situations.  
+
+## How to create a professor user
+### Problem
+**Title:** The user and Professor models are separated.
+**Description:** This is how to create a professor user.
+
+### Solution
+Use a code like this
+```js
+/**
+ * Creates an example professor-type user in the database for demonstration/testing purposes.
+ * If a user with username 'prof.johndoe' does not exist, creates one with a related Professor record.
+ * No user input is required; all values are hardcoded for test use.
+ *
+ * @returns {Promise<void>} Resolves when the user is created or already exists.
+ */
+async function createExampleProfessorUser() {
+    try {
+        const existingUser = await prisma.user.findUnique({
+            where: { username: 'prof.johndoe' }
+        })
+        if (!existingUser) {
+            const user = await prisma.user.create({
+                data: {
+                    name: 'John',
+                    surname: 'Doe',
+                    username: 'prof.johndoe',
+                    password: 'testpassword',
+                    verified: false,
+                    professor: {
+                        create: {
+                            department: 'Computer Science'
+                        }
+                    }
+                },
+                include: { professor: true }
+            })
+            console.log('Created professor user:', user)
+        } else {
+            console.log('Professor user already exists:', existingUser)
+        }
+    } catch (error) {
+        console.error('Error creating professor user:', error)
+        throw error
+    }
+}
+```
+### 3. Notes
+1. The professor is created inside the user.
+2. This concept is also true for other types of users.
