@@ -120,15 +120,22 @@ export {
 
 ```
 src/
-├─ assets/         # Static assets (images, fonts, etc.)
-├─ components/     # Reusable UI components
-├─ pages/          # Top-level components for each route
-├─ hooks/          # Custom React hooks for shared logic
-├─ styles/         # Global styles and Tailwind configuration
-├─ utils/          # Helper functions and utility classes
-├─ services/       # API calls and external service integrations (e.g., api.ts)
-├─ App.tsx         # Main application component
-└─ main.tsx        # Entry point of the application
+ ├─ assets/        # Static assets (e.g., logos, SVGs)
+ ├─ components/    # Reusable UI components
+ │   ├─ ui/        # Footer, Header, Guard, etc.
+ │   └─ hooks/     # Custom hooks (e.g., useAuth)
+ ├─ lib/           # Helper functions (e.g., utils.ts)
+ ├─ pages/         # Page components, grouped by role
+ │   ├─ admin/     # Admin dashboard
+ │   ├─ employer/  # Employer dashboard
+ │   ├─ professor/ # Professor dashboard
+ │   ├─ student/   # Student dashboard
+ │   └─ public/    # Landing, Login, NotFound
+ ├─ services/      # API client logic (e.g., api.ts)
+ ├─ styles/        # Global styles (CSS, Tailwind)
+ ├─ utils/         # Shared utilities
+ ├─ App.tsx        # Root component with router
+ └─ main.tsx       # Entry point
 
 ```
 
