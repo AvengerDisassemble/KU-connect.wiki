@@ -73,3 +73,10 @@ async function createExampleProfessorUser() {
 ### 3. Notes
 1. The professor is created inside the user.
 2. This concept is also true for other types of users.
+
+---
+### 4. Prismaliser
+I found this link during scrolling facebook feed [Prismaliser](https://prismaliser.app/).
+This link can generate an easy ER Diagram. Just copy our prisma schema and paste it in the web. It will automatically generate our ER Diagram.
+Be able to save in PNG file. Here's the example
+<img width="2458" height="1979" alt="KU Connect Prisma Diagram" src="https://github.com/user-attachments/assets/d1992da8-7e9c-42dc-8c1d-5a10fb598229" />
