@@ -79,4 +79,5 @@ async function createExampleProfessorUser() {
 I found this link during scrolling facebook feed [Prismaliser](https://prismaliser.app/).
 This link can generate an easy ER Diagram. Just copy our prisma schema and paste it in the web. It will automatically generate our ER Diagram.
 Be able to save in PNG file. Here's the example
-<img width="2458" height="1979" alt="KU Connect Prisma Diagram" src="https://github.com/user-attachments/assets/d1992da8-7e9c-42dc-8c1d-5a10fb598229" />
+<img alt="KU Connect Prisma Diagram" src="https://github.com/user-attachments/assets/c6839e6b-2e1c-44fb-9947-2fce40d60e57" />
+
