@@ -12,6 +12,7 @@
 - [[Coding Guidelines]]
 - [[Branch Naming Convention]]
 - [[Pull Request Guidelines]]
+- [[Commit Message Guidelines]]
 - [[Technical Notes]]
 - [[Presentation Slide]]
 - [[Team Charter]]
