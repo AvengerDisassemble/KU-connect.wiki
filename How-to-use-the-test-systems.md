@@ -45,3 +45,8 @@ describe('example-database-usage/example.js route', () => {
 })
 ```
 Simply mirroring the file that you are working on is considered sufficient for now.
+
+## How to run
+```bash
+npm run test
+```
