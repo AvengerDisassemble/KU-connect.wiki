@@ -1,5 +1,5 @@
 # Registration
-## Student
+## Job Seeker
 ### For a student or an alumnus who has a KU account
 1. A student enters the account registration page.
 2. The student selects the "register as a job seeker with a KU account" option.
@@ -11,7 +11,7 @@
 ### For an alumnus who doesn't have a KU account.
 1. An alumnus enters the account registration page.
 2. The alumnus selects "register as a job seeker without a KU account."
-3. The alumnus is asked to enter their name and surname, and create a password and a username.
+3. The alumnus is asked to enter their name and surname, and create a password and a username. The system will not let the user progress if his/her username is duplicated. The checker should check the validity of the username automatically, promptly after the user finishes entering the username in the textbox, and notify him/her.
 4. The alumnus finishes that and presses next.
 5. The alumnus is led to a profile creation section for them to create their display profile (not all information should be required to fill out at first).
 6. The alumnus is asked to provide proof of being a KU CPE/SKE student and their contact information. The proof should be provided as a JPEG, PNG, or PDF file with a specific size only. (This one should be a required section in the profile creation page.)
@@ -47,3 +47,36 @@
 
 ## Admin
 The admin's account will be preregistered.
+
+# Login
+## Job Seeker
+### A student with a KU account
+1. The student enters a login page.
+2. The student selects a "login as with a KU account" option.
+3. The student is redirected to Google OAuth.
+4. The student finishes authentication, and Google sends an approval to KU-Connect.
+5. The student's browser is given an access token and a refresh token. The student is redirected to the page they were on before entering the login page.
+### An alumnus without a KU account
+1. The alumnus enters a login page.
+2. The alumnus selects a "login with username" option.
+3. The alumnus enters his/her username and password. If the password or username is wrong, the system tells the user that the username or password is wrong.
+4. When the alumnus successfully authenticates, his/her browser is given an access token and a refresh token. The alumnus is redirected to the page they were on before entering the login page. 
+
+## Company
+1. The company HR enters a login page.
+2. The company HR selects a "login with username" option.
+3. The company HR enters his/her username and password. If the password or username is wrong, the system tells the user that the username or password is wrong.
+4. When the company HR successfully authenticates, his/her browser is given an access token and a refresh token. The company HR is redirected to the page they were on before entering the login page. 
+
+## KU staff member
+1. The KU staff member enters a login page.
+2. The KU staff member selects a "login with a KU account" option.
+3. The KU staff member is redirected to Google OAuth.
+4. The KU staff member finishes authentication, and Google sends an approval to KU-Connect.
+5. The KU staff member's browser is given an access token and a refresh token. The KU staff member is redirected to the page they were on before entering the login page.
+
+## Admin
+1. The admin enters a login page.
+2. The admin selects a "login with username" option.
+3. The admin enters his/her username and password. If the password or username is wrong, the system tells the user that the username or password is wrong.
+4. When the admin successfully authenticates, his/her browser is given an access token and a refresh token. The admin is redirected to the page they were on before entering the login page. 
