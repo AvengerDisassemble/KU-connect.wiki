@@ -20,6 +20,9 @@ Welcome to KU-Connect wiki page!
 - [[API-endpoints]]
 - [SRS Document](https://docs.google.com/document/d/1TMEH6DkOMZ4MJNxskWZKRddUrtCr4KHu4APG103CEtY/edit?usp=sharing)
 
+## Flow Document
+- [[Authentication-Flow-Diagram]]
+
 ## Iteration Plans
 - [[Iteration 1 Plan]]
 - [[Iteration 2 Plan]]
