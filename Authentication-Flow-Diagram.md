@@ -79,4 +79,12 @@ The admin's account will be preregistered.
 1. The admin enters a login page.
 2. The admin selects a "login with username" option.
 3. The admin enters his/her username and password. If the password or username is wrong, the system tells the user that the username or password is wrong.
-4. When the admin successfully authenticates, his/her browser is given an access token and a refresh token. The admin is redirected to the page they were on before entering the login page. 
+4. When the admin successfully authenticates, his/her browser is given an access token and a refresh token. The admin is redirected to the page they were on before entering the login page. # 🔑 KU Connect – Authentication Flows
+
+| **User Type**            | **Login Method**        | **Steps**                                                                                                   | **Result**                                                                 |
+|---------------------------|-------------------------|--------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| **Student (with KU account)** | Google OAuth (KU email) | 1. Click “Login with KU account”  <br> 2. Redirected to Google OAuth  <br> 3. Enter KU email & password  <br> 4. Google approves → redirect back | **Verified student account** <br> Access + Refresh Token issued <br> Redirect to previous page |
+| **Alumnus (no KU account)**  | Username + Password    | 1. Click “Login with username” <br> 2. Enter username + password <br> 3. Backend checks credentials <br> 4. Wrong → error, Correct → tokens issued | **Unverified until admin approves** <br> Access + Refresh Token issued <br> Redirect to previous page |
+| **Company HR**            | Username + Password    | 1. Click “Login with username” <br> 2. Enter company username + password <br> 3. Backend checks credentials <br> 4. Wrong → error, Correct → tokens issued | **Unverified until admin approves** <br> Access + Refresh Token issued <br> Redirect to previous page |
+| **KU Staff Member**       | Google OAuth (KU email) | 1. Click “Login with KU account” <br> 2. Redirected to Google OAuth <br> 3. Enter KU email & password <br> 4. Google approves → redirect back | **Verified staff account** <br> Access + Refresh Token issued <br> Redirect to previous page |
+| **Admin**                 | Username + Password    | 1. Click “Login with username” <br> 2. Enter admin username + password <br> 3. Backend checks credentials <br> 4. Wrong → error, Correct → tokens issued | **Pre-registered account** <br> Access + Refresh Token issued <br> Redirect to previous page |
