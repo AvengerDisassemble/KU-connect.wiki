@@ -79,7 +79,18 @@ The admin's account will be preregistered.
 1. The admin enters a login page.
 2. The admin selects a "login with username" option.
 3. The admin enters his/her username and password. If the password or username is wrong, the system tells the user that the username or password is wrong.
-4. When the admin successfully authenticates, his/her browser is given an access token and a refresh token. The admin is redirected to the page they were on before entering the login page. # 🔑 KU Connect – Authentication Flows
+4. When the admin successfully authenticates, his/her browser is given an access token and a refresh token. The admin is redirected to the page they were on before entering the login page.
+
+# 📝 KU Connect – Registration and Login Flows
+
+| **User Type**              | **Registration Method**     | **Steps**                                                                                                                                               | **Result**                                                                 |
+|-----------------------------|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| **Student (with KU account)** | Google OAuth (KU email)     | 1. Go to registration page <br> 2. Select “Register with KU account” <br> 3. Redirected to Google OAuth <br> 4. Enter KU email & password <br> 5. Fill minimal profile info | **Verified student account created** <br> Redirected to job browsing, logged in |
+| **Alumnus (no KU account)**  | Username + Password         | 1. Go to registration page <br> 2. Select “Register without KU account” <br> 3. Enter name, surname, username, password (username checked for uniqueness) <br> 4. Fill profile info <br> 5. Upload proof of KU affiliation (JPEG/PNG/PDF, required) <br> 6. Provide contact info <br> 7. Submit form | **Unverified student account created** <br> Redirected to job browsing, logged in <br> Admin notified for manual verification |
+| **Company HR**               | Username + Password         | 1. Go to registration page <br> 2. Select “Register as a company” <br> 3. Enter company name, username, password <br> 4. Fill profile info <br> 5. Upload proof of legitimacy (JPEG/PNG/PDF, required) <br> 6. Provide contact info and optional website <br> 7. Submit form | **Unverified HR account created** <br> Redirected to job browsing, logged in <br> Cannot post jobs until admin verifies <br> Admin notified for manual verification |
+| **KU Staff Member**          | Google OAuth (KU email)     | 1. Go to registration page <br> 2. Select “Register as KU staff” <br> 3. Redirected to Google OAuth <br> 4. Enter KU email & password <br> 5. Fill minimal profile info <br> 6. Submit form | **Verified staff account created** <br> Redirected to job browsing, logged in |
+| **Admin**                    | Pre-registered             | Admin accounts are provisioned manually by the system.                                                                                                   | **Pre-registered admin account** ready to log in via username/password |
+
 
 | **User Type**            | **Login Method**        | **Steps**                                                                                                   | **Result**                                                                 |
 |---------------------------|-------------------------|--------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
