@@ -21,3 +21,6 @@
 ## Other
 - ```GET /notifications```: Get the notifications for each users.
 - ```GET /favorites```: Get the user's favorite job recruitment posts.
+
+## API Document
+[API Document](https://avengerdisassemble.postman.co/workspace/ae01a7ff-e1ff-43f6-8d10-4b98ef3a0e7b/request/38929855-fb2f98a5-463a-4d97-94b8-aedecf62c540)
