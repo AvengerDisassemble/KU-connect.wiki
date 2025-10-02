@@ -1,4 +1,4 @@
-> This is the initial design without including the JSON output or input yet. 
+> This will be migrated to Postman
 ## User profiles
 - ```GET /profiles```: Get all user profiles.
 - ```GET /profile/[user ID]```: Get a more detailed user profile with the specified user ID.
