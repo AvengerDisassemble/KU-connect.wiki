@@ -1,6 +1,6 @@
 > This will be migrated to Postman
 ## User profiles
-- ```GET /profiles```: Get all user profiles.
+- ```GET /profile```: Get all user profiles.
 - ```GET /profile/[user ID]```: Get a more detailed user profile with the specified user ID.
 - ```POST /profile```: Create a user profile.
 - ```PATCH /profile```: Update a user profile.
