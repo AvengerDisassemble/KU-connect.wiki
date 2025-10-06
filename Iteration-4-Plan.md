@@ -9,12 +9,12 @@
 - Implement **job browsing, viewing, and searching** features for students to discover opportunities.
 
 ### Features
-- Student registration and login
-- Employer registration and login
-- Student document upload
-- Company profile management for employers 
-- Job posting creation and management
-- Job browsing, viewing, and searching for students
+- Student registration and login.
+- Employer registration and login.
+- Student document upload.
+- Company profile management for employers.
+- Job posting creation and management.
+- Job browsing, viewing, and searching for students.
 
 ### Milestones
 | Milestone                                                                 | Status                  |
