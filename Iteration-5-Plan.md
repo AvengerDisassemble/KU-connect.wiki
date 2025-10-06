@@ -8,13 +8,13 @@
 - Provide **employer verification request** capability to support account validation.
 
 ### Features
-- Student apply for jobs
-- Student save jobs
-- Student notification alerts
-- Student check application status
-- Employer review applications
-- Employer notification/alert system
-- Employer request verification
+- Student apply for jobs.
+- Student save jobs.
+- Student notification alerts.
+- Student check application status.
+- Employer review applications.
+- Employer notification/alert system.
+- Employer request verification.
 
 ### Milestones
 | Milestone                                                                                     | Status                  |
