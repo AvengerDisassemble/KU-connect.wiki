@@ -37,16 +37,10 @@
 12. The company HR is notified via email, and his/her account is unlocked.
 
 ## KU staff member
-1. A KU staff member enters the account registration page.
-2. The KU staff member selects the "register as a KU staff member with a KU account" option.
-3. The KU staff member is redirected to Google OAuth.
-4. The KU staff member enters the email and password and presses enter.
-5. The KU staff member is led to a profile creation section handled by KU-Connect (not all information should be required to fill out at first).
-6. The KU staff member finishes entering their information and presses next. The system creates a verified student account.
-7. The KU staff member is redirected to the job browsing with he/she being logged into their account.
+The staff accounts are registered by the admins.
 
 ## Admin
-The admin's account will be preregistered.
+The admin's account will be preregistered. Other admins can also add admin accounts.
 
 # Login
 ## Job Seeker
@@ -70,10 +64,9 @@ The admin's account will be preregistered.
 
 ## KU staff member
 1. The KU staff member enters a login page.
-2. The KU staff member selects a "login with a KU account" option.
-3. The KU staff member is redirected to Google OAuth.
-4. The KU staff member finishes authentication, and Google sends an approval to KU-Connect.
-5. The KU staff member's browser is given an access token and a refresh token. The KU staff member is redirected to the page they were on before entering the login page.
+2. The KU staff member selects a "login with username" option.
+3. The KU staff member enters his/her username and password. If the password or username is wrong, the system tells the user that the username or password is wrong.
+4. When the KU staff member successfully authenticates, his/her browser is given an access token and a refresh token. The company HR is redirected to the page they were on before entering the login page. 
 
 ## Admin
 1. The admin enters a login page.
