@@ -5,7 +5,7 @@
 2. Certain tasks were left incomplete due to overlapping academic and extracurricular activities.  
 3. Lack of advance work distribution for upcoming iterations – proper planning would help in workload estimation and fair distribution.  
 
-## What went wrong
+## What could be improved
 1. Team communication was clear and effective.  
 2. Proposal presentation was well-prepared and delivered successfully.  
 3. Workload distribution among members was balanced.  
@@ -13,7 +13,7 @@
 5. Development process was generally smooth and consistent.  
 6. Meetings were flexible yet punctual – schedules could be adjusted in advance, and members attended on time after rescheduling.  
 
-## What could be improved
+## How can we improve
 1. Plan and allocate work for the next two iterations (no need to break down the second one yet).  
 2. Apply time estimation techniques such as Planning Poker (to be conducted in the upcoming week).  
 3. Record estimated working hours per iteration in the Discord forum as allocated time.  
