@@ -8,7 +8,7 @@
 - ```GET /jobs```: Get all jobs.
 - ```GET /job/search/[query]```: Search for the job with a query.
 - ```GET /job/[job ID]```: Get the job with that ID.
-- ```GET /job/[job ID]/applyer```: Get the job with that ID.
+- ```GET /job/[job ID]/applyer```: Get the applicants for that job.
 - ```POST /job/[job ID]```: Applying for that job.
 - ```POST /job```: Creating a new job recruitment.
 - ```POST /job/[job ID]/report```: Reporting the job.
