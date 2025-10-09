@@ -1,9 +1,10 @@
 > This will be migrated to Postman
+## Authentication
+- ```GET /auth/me```: Get current user profile.
+
 ## User profiles
 - ```GET /profile```: Get all user profiles.
-- ```GET /auth/me```: Get current user profile.
 - ```GET /profile/[user ID]```: Get a more detailed user profile with the specified user ID.
-- ```POST /profile```: Create a user profile.
 - ```PATCH /profile```: Update a user profile.
 ## Jobs
 - ```GET /jobs```: Get all jobs.
