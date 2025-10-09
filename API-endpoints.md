@@ -1,6 +1,9 @@
 > This will be migrated to Postman
 ## Authentication
 - ```GET /auth/me```: Get current user profile.
+- ```GET /login```: login with email and password.
+- ```GET /logout```: logout the current user.
+- ```GET /auth/refresh```: Get the refresh token of current user since the token will expire in every 15 min.
 
 ## User profiles
 - ```GET /profile```: Get all user profiles.
