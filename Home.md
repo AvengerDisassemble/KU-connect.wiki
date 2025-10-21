@@ -29,6 +29,7 @@ Welcome to KU-Connect wiki page!
 - [[Iteration 3 Plan]]
 - [[Iteration 4 Plan]]
 - [[Iteration 5 Plan]]
+- [[Iteration 6 Plan]]
 - To be added
 
 ## Retrospective Meetings
@@ -36,4 +37,5 @@ Welcome to KU-Connect wiki page!
 - [[Iteration 2 Meeting]]
 - [[Iteration 3 Meeting]]
 - [[Iteration 4 Meeting]]
+- [[Iteration 5 Meeting]]
 - To be added
