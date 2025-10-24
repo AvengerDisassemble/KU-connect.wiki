@@ -19,6 +19,7 @@
 - ```POST /job/[job ID]/report```: Reporting the job.
 - ```POST /job/[job ID]/applyer```: Accepting or rejecting an applyer.
 - ```PATCH /job/[job ID]```: Update the job recruitment.
+- ```DELETE /job/[job ID]```: Deleting the job.
 
 # Job Report
 - ```POST /job/report/[job ID]```: Submit report for a job by ID.
