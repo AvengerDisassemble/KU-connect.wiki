@@ -9,9 +9,9 @@
 - ```GET /profile```: Get all user profiles.
 - ```GET /profile/[user ID]```: Get a more detailed user profile with the specified user ID.
 - ```PATCH /profile```: Update a user profile.
+
 ## Jobs
-- ```GET /jobs```: Get all jobs.
-- ```GET /job/search/[query]```: Search for the job with a query.
+- ```POST /job/list```: Get all jobs with filter.
 - ```GET /job/[job ID]```: Get the job with that ID.
 - ```GET /job/[job ID]/applyer```: Get the applicants for that job.
 - ```POST /job/[job ID]```: Applying for that job.
@@ -19,10 +19,20 @@
 - ```POST /job/[job ID]/report```: Reporting the job.
 - ```POST /job/[job ID]/applyer```: Accepting or rejecting an applyer.
 - ```PATCH /job/[job ID]```: Update the job recruitment.
+
+# Job Report
+- ```POST /job/report/[job ID]```: Submit report for a job by ID.
+- ```GET /job/report/list```: Get all reports.
+- ```DELETE /job/report/[report ID]```: Delete or Resolve report.
+
 ## Account verification and registration
 - ```POST /login```: Verifying for a user logging in.
 - ```POST /signup/user```: Registering a new account for an alumni user.
 - ```POST /signup/enterprise```: Registering a new account for a company.
+
+## Admin dashboard
+- (To Be Added)
+
 ## Other
 - ```GET /notifications```: Get the notifications for each users.
 - ```GET /favorites```: Get the user's favorite job recruitment posts.
