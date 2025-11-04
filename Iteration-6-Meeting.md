@@ -1,4 +1,4 @@
-# Iteration 7 Retrospective Report
+# Iteration 6 Retrospective Report
 
 ## What went well
 1. The team delivered an excellent presentation that clearly demonstrated progress and teamwork.  
