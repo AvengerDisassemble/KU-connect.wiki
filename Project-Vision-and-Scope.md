@@ -1,6 +1,6 @@
 # KU Connect Vision and Scope
-**Author**: Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul, Katharina Viik
-**Revised**: 15 Aug 2025
+**Author:** Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul, Katharina Viik
+**Revised:** 15 Aug 2025
 
 ## Background
 SKE and CPE students currently struggle with scattered job postings across multiple platforms, lack of verification systems, and generic job boards that don't focus on technical roles. Similarly, KU-affiliated employers have difficulty identifying qualified graduates from our programs.
