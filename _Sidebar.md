@@ -17,7 +17,7 @@
 
 
 ## System and Software Design
-- [[Software Design Diagram]]
+- [[Software Design]]
 - [[Database Diagram]]
 - [[API endpoints]]
 - [[Mockup UI]]
