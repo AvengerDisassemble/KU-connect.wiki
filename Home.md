@@ -42,6 +42,7 @@ Browse through our project vision, requirements, technical design, Agile plans, 
 ## 5. Process Flow & Architecture
 - [[Flow Document]]
 - [[Authentication-Flow-Diagram]]
+- [[Software Architecture Document]]
 
 ---
 
