@@ -1,5 +1,5 @@
 # KU Connect Vision and Scope
-Author: Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul
+Author: Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul, Katharina Viik
 Revised: 15 Aug 2025
 
 ## Background
