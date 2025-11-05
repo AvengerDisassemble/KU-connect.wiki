@@ -1,90 +1,84 @@
-# KU Connect Project Plan
-Author: Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul
-
-Revised: 16 Aug 2025
-
-## Statement of Work
-This project will produce a specialized job platform connection **KU's SKE and CPE** students with verified employers that satisfy the requirements as specified in [[Requirements]]. The application will be written in Node.js, JavaScript, using Express.js and Next.js frameworks, and runnable on Windows, Linux, or MacOS, assuming the required software is installed.
-
-## Timeline
-| Period | Major Work and Features |
-|:--------:| ---- |
-|  Aug 7-24 | Project foundation and planning | 
-|          | Stakeholder meetings, system architecture design, development environment setup, risk assessment |
-| Aug 25-Sep 7 | Core system foundation | 
-|          | Database design |
-|          | UI/UX prototyping, security framework setup |
-| Sep 8-Oct 19 | Feature development and integration | 
-|          | Student features (weeks 6-7) |
-|          | Employer features (weeks 8-9) |
-|          | Administrative features and Professor dashboard (week 10) |
-| Oct 20-28 | Testing, deployment, and launch | 
-|          | System integration testing, user acceptance testing, production deployment, documentation completion |
-
-## Milestones
-Week | Milestones
----- | ----
-2 | Stakeholder meetings completed with finalized requirements documentation. |
-| | System architecture design established with technology stack selected. |
-| | Project planning and resource allocation confirmed with team role assignments. |
-5 | Core system foundation development finished with basic platform structure. |
-| | Database design and security framework setup operational. |
-| | UI/UX design and prototyping completed for all major user interfaces. |
-6 | Basic student profile creation and editing interface implemented. |
-| | Employer registration and verification system functional. |
-| | Company profile management system implemented for employers. |
-7 | Employer job posting creation interface completed with detailed specifications. |
-| | Job posting management dashboard functional for employers. |
-| | Job posting display system operational for students to view available positions. |
-8 | Student application submission functionality implemented. |
-| | Student job browsing and filtering system completed with search capabilities. |
-| | Saved opportunities feature operational for job bookmarking. |
-9 | Student authentication system functional. |
-| | Employer notification system operational for receiving application alerts. |
-| | Employer candidate review system completed for viewing student profiles and applications. |
-10 | Administrative user approval system completed for students and employers. |
-| | Administrative job posting approval and moderation system operational. |
-| | Professor dashboard implemented with student registration insights and job market data. |
-| | Platform monitoring tools completed with activity tracking and spam prevention. |
-12 | System testing and deployment completed with platform live in production. |
-| | User acceptance testing successfully conducted with KU stakeholders. |
-| | Training and documentation delivered including user guides and technical docs. |
-| | Platform launch and handover completed with full operational status. |
-
-## Code Quality Maintenance
-- Strictly following guidelines as stated in [[Coding Guidelines]]
-- Maintain code coverage above 80%.
-- All exceptions should be caught and correctly handled.
-- Code is well-documented.
-
-## Risk Management
-### Key Risks:
-- Development or deployment delays due to technical blockers or external factors.
-- Technology integration (KU authentication, new frameworks) difficulties.
-- Changing requirements from stakeholders.
-- Team member unavailability or communication issues.
-- Security vulnerabilities or data privacy breaches.
-
-### Mitigation Strategies:
-- Weekly meetings and status reporting for early risk identification.
-- Regular code reviews and automated testing.
-- Clear documentation and backup processes.
-- Agile, flexible sprint planning with buffer for unexpected changes.
-- Proactive stakeholder engagement to clarify requirements.
-
-### Contingency Plans:
-- Re-prioritize tasks to ensure critical features are delivered on schedule.
-- Reassign tasks across team members as needed.
-- Perform emergency security audits if vulnerabilities detected.
-
-## Roles and Responsibilities
-Team Member | Roles |
----- | ----
-Phantawat | Backend Developer
-Kristawan | Backend Developer & DevOps
-Sunthorn | Frontend Developer
-Nichapat | Frontend Developer 
+# 🧭 KU Connect Project Plan  
+**Authors:** Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul  
+**Revised:** 16 Aug 2025  
 
 
+## 📌 Statement of Work  
+KU Connect is a **specialized job platform** designed to connect **Kasetsart University’s Software and Knowledge Engineering (SKE)** and **Computer Engineering (CPE)** students with **verified employers**.  
+
+The application will be developed using **Node.js (Express.js)** for the backend and **Next.js** for the frontend, and will run on **Windows, Linux, or macOS** environments.
+
+
+## 🗓️ Development Timeline  
+
+| Period | Major Work & Deliverables |
+|:--:|:--|
+| **Aug 7–24, 2025** | **Project Foundation & Planning**<br>• Stakeholder meetings and requirement gathering<br>• Define system architecture and technology stack<br>• Set up development environment and Git workflow<br>• Conduct risk assessment and assign team roles |
+| **Aug 25–Sep 7, 2025** | **Core System Foundation**<br>• Database schema design and initial migration setup<br>• UI/UX wireframes and prototyping in Figma<br>• Security framework setup and environment configuration |
+| **Sep 8–Oct 19, 2025** | **Feature Development & Integration**<br>• Student module implementation (Weeks 6–7)<br>• Employer module implementation (Weeks 8–9)<br>• Admin and Professor dashboards (Week 10)<br>• Integration between frontend and backend APIs |
+| **Oct 20–Nov 10, 2025** | **Finalization & Handover Phase**<br>• Submit final project documentation package<br>• Customer review and revision feedback round<br>• Create presentation materials and summary reports<br>• Official handover and closure meeting with stakeholders |
+| **Nov 11–Nov 20, 2025** | **Testing, Deployment & Documentation**<br>• Full system integration and automated testing<br>• User acceptance testing with KU stakeholders<br>• Production deployment and performance optimization<br>• Preparation of final documentation and deliverables for customer review |
+
+
+## 🚀 Milestones  
+
+| Week | Key Milestones |
+|:--:|:--|
+| **Week 2** | ✅ Stakeholder meetings completed and requirements finalized.<br>✅ System architecture designed and tech stack selected.<br>✅ Team roles and project plan confirmed. |
+| **Week 5** | ✅ Core backend and frontend structure implemented.<br>✅ Database schema and security framework operational.<br>✅ UI/UX prototypes approved. |
+| **Week 6** | ✅ Student profile creation & editing functional.<br>✅ Employer registration and verification active.<br>✅ Company profile management implemented. |
+| **Week 7** | ✅ Employer job posting interface completed.<br>✅ Job management dashboard functional.<br>✅ Job display page available for students. |
+| **Week 8** | ✅ Student job application and browsing system ready.<br>✅ Search and filtering features completed.<br>✅ Saved opportunities (bookmark) feature added. |
+| **Week 9** | ✅ Authentication system integrated (students & employers).<br>✅ Employer notifications active.<br>✅ Candidate review page for employers completed. |
+| **Week 10** | ✅ Admin verification dashboard ready.<br>✅ Admin moderation tools for posts and users working.<br>✅ Professor analytics dashboard implemented.<br>✅ System monitoring and logging setup. |
+| **Week 12** | ✅ Full system testing completed.<br>✅ User acceptance testing with KU stakeholders.<br>✅ Deployment finalized.<br>✅ User guides and technical documentation delivered.<br>✅ Platform officially launched. |
+
+
+## 🧩 Code Quality & Maintenance  
+
+- Follow team **Coding Guidelines** strictly.  
+- Maintain **>80% test coverage** across backend and frontend.  
+- Implement proper **error handling** for all user-facing and system operations.  
+- Keep code **self-documented** with consistent naming and structure.  
+
+
+## ⚠️ Risk Management  
+
+### Key Risks  
+| Risk | Potential Impact |
+|:--|:--|
+| Development or deployment delays | Extended timeline, missed deadlines |
+| KU OAuth integration issues | Login or verification delays |
+| Changing stakeholder requirements | Rework and timeline extension |
+| Team unavailability or miscommunication | Task dependencies delayed |
+| Security vulnerabilities or data breaches | Loss of trust, system downtime |
+
+### Mitigation Strategies  
+- Weekly progress meetings for early issue detection.  
+- Code reviews and automated testing pipelines.  
+- Maintain clear documentation and backups.  
+- Use agile sprints with built-in buffer time.  
+- Regular stakeholder check-ins for alignment.  
+
+### Contingency Plans  
+- Re-prioritize features if deadlines tighten.  
+- Redistribute tasks among developers.  
+- Perform emergency security patching and audits if needed.  
+
+
+## 👥 Roles & Responsibilities  
+
+| Team Member | Role | Responsibilities |
+|:--|:--|:--|
+| **Phantawat Lueangsiriwattana** | Backend Developer | Core API development, database integration |
+| **Kristawan Jaroenrad** | Backend Developer & DevOps | Database management, CI/CD pipeline setup, authentication system |
+| **Sunthorn Kompita** | Frontend Developer | UI implementation, responsive design, user interaction flows |
+| **Nichapat Sirinantanakul** | Frontend Developer | Component design, styling, accessibility, testing and bug fixes |
+
+
+## ✅ Summary  
+
+KU Connect will deliver a **secure, scalable, and user-friendly job platform** bridging KU’s SKE/CPE community with verified employers.  
+The project follows a **structured 12-week timeline** with defined milestones, testing standards, and risk management to ensure a **successful and stable launch**.
 
 
