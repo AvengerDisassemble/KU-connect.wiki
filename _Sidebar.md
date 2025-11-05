@@ -13,6 +13,7 @@
 - [[Requirements]]
 - [[Use Cases]]
 - [[Domain Diagram]]
+- [[ER Diagram]]
 
 
 ## System and Software Design
