@@ -23,7 +23,7 @@ Browse through our project vision, requirements, technical design, Agile plans, 
 ---
 
 ## 3. System & Software Design
-- [[Software Design Diagram]]
+- [[Software Design]]
 - [[Database Diagram]]
 - [[API-endpoints]]
 - [[Mockup UI]]
