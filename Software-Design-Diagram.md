@@ -46,29 +46,29 @@ KU-Connect is a full-stack web application connecting students, employers, profe
 ┌────────────────────▼────────────────────────────────────┐
 │                 Backend (Express.js)                    │
 │                                                         │
-│  ┌──────────────────────────────────────────────────┐  │
-│  │           Middleware Layer                       │  │
-│  │  • CORS                                          │  │
-│  │  • express-rate-limit (9 rate limiters)         │  │
-│  │  • JWT Authentication                            │  │
-│  │  • RBAC (Role-Based Access Control)             │  │
-│  │  • Joi Validation                                │  │
-│  │  • Error Handler (centralized)                   │  │
-│  └──────────────────────────────────────────────────┘  │
+│  ┌──────────────────────────────────────────────────┐   │
+│  │           Middleware Layer                       │   │
+│  │  • CORS                                          │   │
+│  │  • express-rate-limit (9 rate limiters)          │   │
+│  │  • JWT Authentication                            │   │
+│  │  • RBAC (Role-Based Access Control)              │   │ 
+│  │  • Joi Validation                                │   │
+│  │  • Error Handler (centralized)                   │   │
+│  └──────────────────────────────────────────────────┘   │
 │                                                         │
-│  ┌──────────────────────────────────────────────────┐  │
-│  │           Application Layer                      │  │
-│  │  • Controllers (request handling)                │  │
-│  │  • Services (business logic)                     │  │
-│  │  • Validators (Joi schemas)                      │  │
-│  └──────────────────────────────────────────────────┘  │
+│  ┌──────────────────────────────────────────────────┐   │
+│  │           Application Layer                      │   │
+│  │  • Controllers (request handling)                │   │
+│  │  • Services (business logic)                     │   │
+│  │  • Validators (Joi schemas)                      │   │
+│  └──────────────────────────────────────────────────┘   │
 │                                                         │
-│  ┌──────────────────────────────────────────────────┐  │
-│  │           Data Layer                             │  │
-│  │  • Prisma ORM                                    │  │
-│  │  • Models (12+ entities)                         │  │
-│  │  • Migration system                              │  │
-│  └──────────────────────────────────────────────────┘  │
+│  ┌──────────────────────────────────────────────────┐   │
+│  │           Data Layer                             │   │
+│  │  • Prisma ORM                                    │   │
+│  │  • Models (12+ entities)                         │   │
+│  │  • Migration system                              │   │
+│  └──────────────────────────────────────────────────┘   │
 └────────────────────┬────────────────────────────────────┘
                      │
 ┌────────────────────▼────────────────────────────────────┐
