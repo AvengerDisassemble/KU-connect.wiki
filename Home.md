@@ -18,6 +18,7 @@ Browse through our project vision, requirements, technical design, Agile plans, 
 - [[Requirements]]
 - [[Use Cases]]
 - [[Domain Diagram]]
+- [[ER Diagram]]
 
 ---
 
@@ -42,7 +43,6 @@ Browse through our project vision, requirements, technical design, Agile plans, 
 ## 5. Process Flow & Architecture
 - [[Flow Document]]
 - [[Authentication-Flow-Diagram]]
-- [[Software Design Diagram]]
 
 ---
 
