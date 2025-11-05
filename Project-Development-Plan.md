@@ -16,8 +16,8 @@ The application will be developed using **Node.js (Express.js)** for the backend
 | **Aug 7–24, 2025** | **Project Foundation & Planning**<br>• Stakeholder meetings and requirement gathering<br>• Define system architecture and technology stack<br>• Set up development environment and Git workflow<br>• Conduct risk assessment and assign team roles |
 | **Aug 25–Sep 7, 2025** | **Core System Foundation**<br>• Database schema design and initial migration setup<br>• UI/UX wireframes and prototyping in Figma<br>• Security framework setup and environment configuration |
 | **Sep 8–Oct 19, 2025** | **Feature Development & Integration**<br>• Student module implementation (Weeks 6–7)<br>• Employer module implementation (Weeks 8–9)<br>• Admin and Professor dashboards (Week 10)<br>• Integration between frontend and backend APIs |
-| **Oct 20–Nov 10, 2025** | **Finalization & Handover Phase**<br>• Submit final project documentation package<br>• Customer review and revision feedback round<br>• Create presentation materials and summary reports<br>• Official handover and closure meeting with stakeholders |
-| **Nov 11–Nov 20, 2025** | **Testing, Deployment & Documentation**<br>• Full system integration and automated testing<br>• User acceptance testing with KU stakeholders<br>• Production deployment and performance optimization<br>• Preparation of final documentation and deliverables for customer review |
+| **Oct 20–Nov 10, 2025** | **Finalization & Handover Phase**<br>• Submit final project documentation package<br>• Customer review and revision feedback round<br>• Create presentation materials and summary reports<br>• Preparation of final documentation and deliverables for customer review |
+| **Nov 11–Nov 20, 2025** | **Testing, Deployment & Documentation**<br>• Full system integration and automated testing<br>• User acceptance testing with KU stakeholders<br>• Production deployment and performance optimization<br>• Official handover and closure meeting with stakeholders |
 
 
 ## 🚀 Milestones  
