@@ -1,6 +1,6 @@
 # KU Connect User Stories
-Author: Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul  
-Revised: 16 Aug 2025
+**Author**: Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul, Katharina Viik
+**Revised**: 16 Aug 2025
 
 ## Student User Stories
 
