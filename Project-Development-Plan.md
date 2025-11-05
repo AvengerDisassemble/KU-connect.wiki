@@ -1,5 +1,5 @@
 # 🧭 KU Connect Project Plan  
-**Authors:** Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul  
+**Authors:** Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul, Katharina Viik
 **Revised:** 16 Aug 2025  
 
 
