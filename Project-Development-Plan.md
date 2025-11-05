@@ -74,6 +74,7 @@ The application will be developed using **Node.js (Express.js)** for the backend
 | **Kristawan Jaroenrad** | Backend Developer & DevOps | Database management, CI/CD pipeline setup, authentication system |
 | **Sunthorn Kompita** | Frontend Developer | UI implementation, responsive design, user interaction flows |
 | **Nichapat Sirinantanakul** | Frontend Developer | Component design, styling, accessibility, testing and bug fixes |
+| **Katharina Viik** | Backend Developer | API development, documentation |
 
 
 ## ✅ Summary  
