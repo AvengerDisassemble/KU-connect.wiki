@@ -68,7 +68,7 @@ This directory contains proper UML sequence diagrams for the KU-Connect platform
 ---
 
 
-### 3. University Impact [[(University Impact)]]
+### 3. University Impact ([[University Impact]])
 
 **Scenario 1: Graduate Employment Update**
 - Trigger: Graduate updates employment status
@@ -92,7 +92,7 @@ This directory contains proper UML sequence diagrams for the KU-Connect platform
 
 ---
 
-### 4. Platform System Overview [[(Platform Overview)]]
+### 4. Platform System Overview ([[Platform Overview]])
 
 **Scenario 1: Multi-Role User Registration**
 - Trigger: New user selects role and registers
