@@ -28,6 +28,7 @@ Browse through our project vision, requirements, technical design, Agile plans, 
 - [[API-endpoints]]
 - [[Mockup UI]]
 - [SRS Document](https://docs.google.com/document/d/1TMEH6DkOMZ4MJNxskWZKRddUrtCr4KHu4APG103CEtY/edit?usp=sharing)
+- [[Sequence Diagram]]
 
 ---
 
