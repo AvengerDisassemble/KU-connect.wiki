@@ -21,7 +21,7 @@
 - [[Database Diagram]]
 - [[API endpoints]]
 - [[Mockup UI]]
-
+- [[Sequence Diagram]]
 
 ## Development Standards and Guidelines
 - [[Coding Guidelines]]
