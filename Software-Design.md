@@ -98,19 +98,10 @@ This separation ensures **maintainability**, **testability**, and **scalability*
 │   └── README.md
 │
 └── /frontend                      # Frontend (React + Vite + TS)
-    └── /src
-        ├── /assets
-        ├── /components
-        │   ├── /ui         # shared UI (Header, Footer, Guard)
-        │   └── /hooks      # custom hooks
-        ├── /lib            # helpers
-        ├── /pages          # grouped by role
-        │   ├── /admin /employer /professor /student /public
-        ├── /services       # api.ts
-        ├── /styles         # global.css
-        ├── /utils
-        ├── App.tsx
-        └── main.tsx  
+    ├── src/
+    ├── vite.config.ts
+    ├── tailwind.config.js
+    └── README.md
 ```
 
 ---
