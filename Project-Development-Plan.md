@@ -1,12 +1,27 @@
 # 🧭 KU Connect Project Plan  
+
 **Authors:** Phantawat Lueangsiriwattana, Sunthorn Kompita, Kristawan Jaroenrad, Nichapat Sirinantanakul, Katharina Viik
-**Revised:** 16 Aug 2025  
+
+**Revised:** 17 Aug 2025  
 
 
-## 📌 Statement of Work  
-KU Connect is a **specialized job platform** designed to connect **Kasetsart University’s Software and Knowledge Engineering (SKE)** and **Computer Engineering (CPE)** students with **verified employers**.  
+## 📘 1. Statement of Work  
 
-The application will be developed using **Node.js (Express.js)** for the backend and **Next.js** for the frontend, and will run on **Windows, Linux, or macOS** environments.
+KU Connect is a specialized job platform connecting Kasetsart University’s SKE/CPE students with verified employers and will run on **Windows, Linux, or macOS** environments.  
+
+The system is built using:  
+- **Backend:** Node.js (Express.js) + Prisma  
+- **Frontend:** React + TypeScript + Vite  
+- **Database:** PostgreSQL (production), SQLite (dev/test)  
+- **Auth:** JWT + Google OAuth  
+
+Supported user roles:  
+- 🎓 Students  
+- 🏢 Employers  
+- 🛡️ Admins  
+- 📊 Professors  
+
+The goal is to deliver a secure, reliable, and scalable job-matching system with clear role-based workflows.
 
 
 ## 🗓️ Development Timeline  
@@ -34,12 +49,77 @@ The application will be developed using **Node.js (Express.js)** for the backend
 | **Week 12** | ✅ Full system testing completed.<br>✅ User acceptance testing with KU stakeholders.<br>✅ Deployment finalized.<br>✅ User guides and technical documentation delivered.<br>✅ Platform officially launched. |
 
 
+## 🧩 Architecture & Technology Overview
+
+Tech Stack
+- Backend: Node.js (Express.js)
+- Frontend: React 19 + TypeScript + Vite
+- Database: PostgreSQL (prod), SQLite (dev/test)
+- ORM: Prisma
+- Auth: JWT + Google OAuth (HttpOnly encrypted cookies)
+- Architecture Pattern: Layered modular monolith
+- Storage: Local filesystem (development), S3 planned
+
+Architecture Principles
+- 🔒 Security-first design (bcrypt, RBAC, validation, rate limiting)
+- 🧱 Clear separation of concerns
+- 🧩 Modular feature structure
+- 📦 Stateless backend API
+- 🛠️ Strong typing using TypeScript
+
+
 ## 🧩 Code Quality & Maintenance  
 
 - Follow team **Coding Guidelines** strictly.  
 - Maintain **>80% test coverage** across backend and frontend.  
 - Implement proper **error handling** for all user-facing and system operations.  
 - Keep code **self-documented** with consistent naming and structure.  
+
+
+## 🔄 Development Process
+
+**Agile Methodology**
+
+Each iteration included:
+* Planning and user stories
+* Backend + frontend implementation
+* Integration testing
+* Documentation updates in Wiki
+* Iteration review + retrospective
+
+Documented in:
+* Iteration 1–7 Plans
+* Iteration 1–6 Meetings
+
+**Git Workflow**
+* main → stable
+* dev → iteration integration
+* feature/* → feature branches
+
+Pull Request requirements:
+* Clear title & description
+* Completed checklist
+* Reviewer approval
+* Tests passing
+
+
+## 🧪 Testing & Quality Strategy
+
+**Testing**
+* **Unit tests** → service logic
+* **Integration tests** → API endpoints via SQLite
+* **Manual testing** → all role flows
+* **Regression testing** → pre-release
+* **User Acceptance Testing (UAT)** → KU stakeholders
+
+**Definition of Done**
+
+A feature is DONE when:
+* Code implemented
+* Tests written & passing
+* No critical bugs
+* Wiki documentation updated
+* Demoed in iteration review
 
 
 ## ⚠️ Risk Management  
@@ -77,9 +157,29 @@ The application will be developed using **Node.js (Express.js)** for the backend
 | **Katharina Viik** | Backend Developer | API development, documentation |
 
 
+## 📦 Final Deliverables
+
+* Live KU Connect deployment
+* Backend + frontend repositories
+* Unit + integration test suites
+* Complete documentation (Wiki):
+  * Project Vision & Scope
+  * Requirements & Use Cases
+  * ER Diagram & Domain Diagram
+  * Software Architecture Document
+  * API Endpoints
+  * Coding / PR / Commit Guidelines
+  * Iteration Plans & Meeting Notes
+  * Test Plan + Test Results
+* Final presentation slides
+* Demo materials
+
+
 ## ✅ Summary  
 
-KU Connect will deliver a **secure, scalable, and user-friendly job platform** bridging KU’s SKE/CPE community with verified employers.  
-The project follows a **structured 12-week timeline** with defined milestones, testing standards, and risk management to ensure a **successful and stable launch**.
+KU Connect delivers a **secure, role-based, and user-friendly hiring platform** that connects Kasetsart University’s **SKE/CPE students** with **verified employers** through streamlined job posting, application, and review workflows. Built with a modern **Node.js + Express + Prisma + React + Vite + PostgreSQL** architecture, the system ensures **scalability, maintainability, and strong security** using JWT authentication, RBAC, and validated data models.  
+
+The project was developed over a **structured 12-week timeline**, following Agile iterations with clearly defined milestones, documentation, testing standards, and risk mitigation practices. The final release includes all core features for students, employers, admins, and professors, supported by comprehensive documentation and a fully deployed platform ready for real-world use.
+
 
 
