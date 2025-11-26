@@ -70,8 +70,14 @@ Browse through our project vision, requirements, technical design, Agile plans, 
 - *To be added*
 
 ---
+## 8. Testing & QA Documentation
+### 8.1 Backend Testing
+- [Backend Test Plan]()
+- [Backend Test Cases]()
 
-## 8. Future Additions
+
+
+## 9. Future Additions
 > *(For upcoming expansion — optional to create later)*  
 > - **AI Development Workflow** – documenting `/ai/` structure, prompts 
 > - **DevOps & Deployment Guide** – CI/CD, environment setup, Docker, cloud deployment  
