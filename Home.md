@@ -56,6 +56,7 @@ Browse through our project vision, requirements, technical design, Agile plans, 
 - [[Iteration 5 Plan]]
 - [[Iteration 6 Plan]]
 - [[Iteration 7 Plan]]
+- [[Iteration 8 Plan]]
 - *To be added*
 
 ---
@@ -67,6 +68,7 @@ Browse through our project vision, requirements, technical design, Agile plans, 
 - [[Iteration 4 Meeting]]
 - [[Iteration 5 Meeting]]
 - [[Iteration 6 Meeting]]
+- [[Iteration 7 Meeting]]
 - *To be added*
 
 ---
