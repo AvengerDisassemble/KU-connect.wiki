@@ -44,6 +44,7 @@
 - [[Iteration 5 Plan]]
 - [[Iteration 6 Plan]]
 - [[Iteration 7 Plan]]
+- [[Iteration 8 Plan]]
 - To be added
 
 
@@ -54,5 +55,6 @@
 - [[Iteration 4 Meeting]]
 - [[Iteration 5 Meeting]]
 - [[Iteration 6 Meeting]]
+- [[Iteration 7 Meeting]]
 - To be added
 
