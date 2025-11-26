@@ -82,11 +82,4 @@ Browse through our project vision, requirements, technical design, Agile plans, 
 - [Frontend Test Cases](https://docs.google.com/document/d/1ObRg_yASboxHh2CNBoaqfeh2SqrtbpVVbMeDGvxFyjc/edit?usp=sharing)
 - [Frontend Test Reports](https://docs.google.com/document/d/1QkhnVFTZZAZfhscC0lwLcgJxoXzhZR6eYP7G6-h3PaE/edit?usp=sharing)
 
-
-## 9. Future Additions
-> *(For upcoming expansion — optional to create later)*  
-> - **AI Development Workflow** – documenting `/ai/` structure, prompts 
-> - **DevOps & Deployment Guide** – CI/CD, environment setup, Docker, cloud deployment  
-> - **Security & Compliance Notes** – OWASP & PDPA readiness  
-
 ---
