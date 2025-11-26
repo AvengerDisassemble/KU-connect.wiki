@@ -72,16 +72,19 @@ Browse through our project vision, requirements, technical design, Agile plans, 
 ---
 ## 8. Testing & QA Documentation
 ### 8.1 Backend Testing
-- [Backend Test Plan]()
-- [Backend Test Cases]()
-
+- [Backend Test Plan](https://docs.google.com/document/d/1dyRLW-eWjUyuadLqLriUvx6By3veS2iPIqqkweRfKXM/edit?usp=sharing)
+- [Backend Test Cases](https://docs.google.com/document/d/1fZSNceFz7tk_Fysx9vErv4rwsNuXP3atV2ci72Djkbs/edit?usp=sharing)
+- [Backend Test Reports](https://docs.google.com/document/d/1nsrtvbukWMHNSoCUBNYper1TT8SEwLxnzI2BBQeIgBE/edit?usp=sharing)
+### 8.2 Frontend Testing
+- [Frontend Test Plan](https://docs.google.com/document/d/18X_ZvPGHxFyX6qISa__Am9wmOqqrjNFMT-KDIrXYJ5c/edit?usp=sharing)
+- [Frontend Test Cases](https://docs.google.com/document/d/1ObRg_yASboxHh2CNBoaqfeh2SqrtbpVVbMeDGvxFyjc/edit?usp=sharing)
+- [Frontend Test Reports](https://docs.google.com/document/d/1QkhnVFTZZAZfhscC0lwLcgJxoXzhZR6eYP7G6-h3PaE/edit?usp=sharing)
 
 
 ## 9. Future Additions
 > *(For upcoming expansion — optional to create later)*  
 > - **AI Development Workflow** – documenting `/ai/` structure, prompts 
 > - **DevOps & Deployment Guide** – CI/CD, environment setup, Docker, cloud deployment  
-> - **QA & Test Plan** – coverage reports, tools, test strategies  
 > - **Security & Compliance Notes** – OWASP & PDPA readiness  
 
 ---
